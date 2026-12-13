@@ -10,7 +10,7 @@ ReactDOM.createRoot(document.getElementById('root')).render(
     <HashRouter>
       <Routes>
         <Route path="/admin/*" element={<AdminApp />} />
-        <Route path="/" element={<App />} />
+        <Route path="/*" element={<App />} />
       </Routes>
     </HashRouter>
   </React.StrictMode>
